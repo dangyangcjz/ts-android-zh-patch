@@ -1,0 +1,5 @@
+new_res.arsc
+*.ks
+*.apk
+__pycache__/
+*.pyc
